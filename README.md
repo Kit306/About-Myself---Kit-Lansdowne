@@ -11,3 +11,13 @@ Role: Junior Business Analyst
 Company: IBM 
 Hobbies: Golf, Southampton FC
 ```
+
+## My Work Process
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[Email vendors]
+    B --> C[Vendor delivers demo]
+    C --> D[Deliver feedback in PowerPoint]
+    D --> E([End])
+```
