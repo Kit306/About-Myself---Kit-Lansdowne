@@ -6,8 +6,8 @@ In my free time I love playing sports, particularly golf, where I am a member at
 
 ![Demo of the app](https://media.giphy.com/media/kDBhIleBxCo8rQndiK/giphy.gif)
 
-'''text
+```text
 Role: Junior Business Analyst 
 Company: IBM 
 Hobbies: Golf, Southampton FC
-'''
+```
